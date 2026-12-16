@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="AIWorkForce.API/AIWorkForce.API.csproj" />
+  </Folder>
+  <Folder Name="/docs/" />
+  <Folder Name="/tests/" />
+  <Folder Name="/UI/">
+    <Project Path="ReactFrontEnd/reactfrontend.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="AIWorkForce/AIWorkForce.csproj" />
+</Solution>
